@@ -41,7 +41,9 @@ _Phần này sẽ nói chung chung về các quy ước khi làm để mọi ng�
   
 _Nói chung mục tiêu hướng tới là mỗi app 1 bộ API riêng. Không chung đụng. Còn mục tiêu sâu xa hơn thì đi uống beer nói phét sau._
 
-### II. Url params: 
+### II. Các cách truyền params từ client tới sever: 
+
+1. Url params.
 
 > Url params là dạng params ngay trên url, là 1 phần của url đó luôn. Thường sẽ để gắn id và id đó cũng là id của 1 table trong db.
 
@@ -52,6 +54,22 @@ Rồi thì quy ước luôn
 * Chỉ được phép có 1 param trên url param.
 
 * Url dài hay ngắn mặc kệ. Chả sao cả, nhưng teammate đọc mà khó hiểu thì ăn chửi. Thế thôi.
+
+2. Query params (Query string).
+
+> Query param là cái loại mà để sau dấu ? của url ý. Cái loại này có dạng `?id=123&name=abc`
+
+* Nếu param là array thì sẽ cách nhau bằng dấu phẩy
+* Nếu param là string và trong string có dấu phẩy thì bổ sung thêm dấu nháy đơn bao ngoài param.
+
+3. Body (request/response)
+
+> Là cái mớ được gửi trong body mà thường là dạng JSON. Và cũng chỉ nói về dạng JSON thôi, các dạng khác thì sẽ là trường hợp đặc biệt gắn với các API đó nên không nhắc tới ở đây.
+
+* Dữ liệu gửi lên luôn luôn ở dạng JSON
+* Số điện thoại luôn luôn là dạng String.
+* Date time luôn luôn là String ISO => (sẽ có trường hợp đặc biệt nhưng chủ yếu là ISO).
+* Dữ liệu trong body không vượt quá 4 kilobytes 
 
 ### III Các Method và ý nghĩa của nó.
 
