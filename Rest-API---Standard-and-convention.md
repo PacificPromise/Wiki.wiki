@@ -28,6 +28,10 @@ _Phần này sẽ nói chung chung về các quy ước khi làm để mọi ng�
 
 > Đại khái là mỗi app có một Endpoint riêng chia ra để không chung đụng với nhau. Kể cả các API dùng chung, có chung chức năng giữa các app nhưng vẫn nên tách endpoint ra khác nhau.
 
+* Mỗi App sẽ luôn luôn có 1 API riêng nên sẽ luôn luôn có 1 đầu riêng biệt để app dễ config 
+
+`Ex: /api/customer => cho app customer 
+     /api/merchant =>. cho app merchant`
 
 1. Url params: 
 
