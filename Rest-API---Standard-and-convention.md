@@ -30,8 +30,11 @@ _Phần này sẽ nói chung chung về các quy ước khi làm để mọi ng�
 
 * Mỗi App sẽ luôn luôn có 1 API riêng nên sẽ luôn luôn có 1 đầu riêng biệt để app dễ config 
 
-`Ex: /api/customer => cho app customer 
-     /api/merchant =>. cho app merchant`
+Ex: 
+
+    /api/customer => cho app customer. 
+
+    /api/merchant =>. cho app merchant
 
 1. Url params: 
 
