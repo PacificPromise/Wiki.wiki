@@ -28,14 +28,15 @@ _Phần này sẽ nói chung chung về các quy ước khi làm để mọi ng�
 
 > Đại khái là mỗi app có một Endpoint riêng chia ra để không chung đụng với nhau. Kể cả các API dùng chung, có chung chức năng giữa các app nhưng vẫn nên tách endpoint ra khác nhau.
 
-Ex:
-
 * Mỗi App sẽ luôn luôn có 1 API riêng nên sẽ luôn luôn có 1 đầu riêng biệt để app dễ config 
   * /api/customer => dành cho app customer.
   * /api/merchant => dành cho app merchant.
 
-
-
+* Các app có các API với function giống nhau vẫn phải tách ra các endpoint khác nhau, không để chung vào 1 endpoint. 
+  * Cùng là login thì để riêng /api/customer/login, /api/merchant/login
+  * Cùng là 1 vài ham common nào đó mà app nào cũng giống nhau thì để thành 2 cái /api/customer/common, /api/merchant/common
+  * etc...
+  
 1. Url params: 
 
 > Url params là dạng params ngay trên url, là 1 phần của url đó luôn. Thường sẽ để gắn id và id đó cũng là id của 1 table trong db.
