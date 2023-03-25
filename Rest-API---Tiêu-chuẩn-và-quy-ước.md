@@ -12,3 +12,9 @@ _Hiện tại thì để mà nói thì mọi người vẫn viết API như bìn
 
 * POST, GET, PUT, PATCH, DELETE loạn cào cào lên => không theo quy tắc nào cả. Ờ thì ai cũng biết là Post cho insert rồi Put cho update hay Get cho lấy data, nhưng mà tới vừa insert vừa update thì sao, rồi trường hợp xử lý lồng có cả delete dữ liệu kèm cập nhật kèm thêm mới rồi trả về dữ liệu nữa thì sao :v 
 
+* Rồi PUT là update đúng không thế sao endpoint còn kèm thêm từ update vào làm gì kiểu ```PUT-/api/product/update?id=10```. :v nhìn có ngứa mắt không chứ.
+
+* Rồi lại PUT tiếp này nhưng mà body request gửi lên 10 field thì update 10 còn gửi lên 2 thì update 2, mà tao nhớ không nhầm thì cái đó là patch thì tính ra vài anh em chưa phân biệt được put và patch.
+
+
+
