@@ -1,4 +1,4 @@
-# Rest API   Tiêu chuẩn và quy ước
+# Rest API   Tiêu chuẩn và quy ước (do tao nghĩ ra)
 
 _Hế lô mấy cưng, nếu mấy cưng đọc được những dòng thì cố gắng đọc cho bằng hết nhá. Vì tao đã mất thời gian viết ra nên đứa nào không đọc thì tao xẻo._
 
