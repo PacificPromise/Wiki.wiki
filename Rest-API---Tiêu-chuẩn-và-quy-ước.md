@@ -12,9 +12,11 @@ _Hiện tại thì để mà nói thì mọi người vẫn viết API như bìn
 
 * POST, GET, PUT, PATCH, DELETE loạn cào cào lên => không theo quy tắc nào cả. Ờ thì ai cũng biết là Post cho insert rồi Put cho update hay Get cho lấy data, nhưng mà tới vừa insert vừa update thì sao, rồi trường hợp xử lý lồng có cả delete dữ liệu kèm cập nhật kèm thêm mới rồi trả về dữ liệu nữa thì sao :v 
 
-* Rồi PUT là update đúng không thế sao endpoint còn kèm thêm từ update vào làm gì kiểu ```PUT-/api/product/update?id=10```. :v nhìn có ngứa mắt không chứ.
+* Rồi PUT là update đúng không thế sao endpoint còn kèm thêm từ update vào làm gì kiểu ```PUT-api/product/update?id=10```. :v nhìn có ngứa mắt không chứ.
 
 * Rồi lại PUT tiếp này nhưng mà body request gửi lên 10 field thì update 10 còn gửi lên 2 thì update 2, mà tao nhớ không nhầm thì cái đó là patch thì tính ra vài anh em chưa phân biệt được put và patch.
+
+* Rồi GET thì lại chèn thêm list, hoặc get trong url kiểu ```GET - api/product/list``` hoặc ```GET - api/product/getPagingProduct``` đấy nhìn có tức mắt không.
 
 ## Quy ước
 
@@ -22,9 +24,22 @@ _Phần này sẽ nói chung chung về các quy ước khi làm để mọi ng�
 
 ### Các kiểu truyền params và cách dùng.
 
-1. Url params: 
-> là dạng params ngay trên url, là 1 phần của url đó luôn. Thường sẽ để gắn id và id đó cũng là id của 1 table trong db.
+1. App endpoint:
 
+> Đại khái là mỗi app có một Endpoint riêng chia ra để không chung đụng với nhau. Kể cả các API dùng chung, có chung chức năng giữa các app nhưng vẫn nên tách endpoint ra khác nhau.
+
+
+1. Url params: 
+
+> Url params là dạng params ngay trên url, là 1 phần của url đó luôn. Thường sẽ để gắn id và id đó cũng là id của 1 table trong db.
+
+Rồi thì quy ước luôn 
+
+* Param phải luôn luôn là 1 id.
+
+* Chỉ được phép có 1 param trên url param.
+
+* Url dài hay ngắn mặc kệ
 
 ### Các Method và ý nghĩa của nó.
 
