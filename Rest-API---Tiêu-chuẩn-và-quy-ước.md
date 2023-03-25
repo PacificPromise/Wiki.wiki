@@ -16,5 +16,18 @@ _Hiện tại thì để mà nói thì mọi người vẫn viết API như bìn
 
 * Rồi lại PUT tiếp này nhưng mà body request gửi lên 10 field thì update 10 còn gửi lên 2 thì update 2, mà tao nhớ không nhầm thì cái đó là patch thì tính ra vài anh em chưa phân biệt được put và patch.
 
+## Quy ước
+
+_Phần này sẽ nói chung chung về các quy ước khi làm để mọi người cùng theo. Ờ thì mục đích là thế. Nếu có sai thì report cho tao sửa lại. Tài liệu nào chả cần update dăm ba lần mới hoàn thiện, sách giáo khoa thì cũng tái bản cả chục lần cơ mà._
+
+### Các kiểu truyền params và cách dùng.
+
+1. Url params: 
+> là dạng params ngay trên url, là 1 phần của url đó luôn. Thường sẽ để gắn id và id đó cũng là id của 1 table trong db.
 
 
+### Các Method và ý nghĩa của nó.
+
+1. GET:
+
+- Chỉ được dùng để lấy dữ liệu 
