@@ -1,4 +1,6 @@
-# Rest API   Tiêu chuẩn và quy ước (do tao nghĩ ra)
+Rest API   Tiêu chuẩn và quy ước (do tao nghĩ ra)
+
+***
 
 _Hế lô mấy cưng, nếu mấy cưng đọc được những dòng thì cố gắng đọc cho bằng hết nhá. Vì tao đã mất thời gian viết ra nên đứa nào không đọc thì tao xẻo._
 
@@ -6,7 +8,7 @@ Thứ 1: Tao biết là chỉ có người việt nam đọc cái này thôi nê
 
 Thứ 2: là tao thấy team tao toàn thằng giỏi mà mỗi thằng 1 bộ kiếm pháp, bí kíp khác nhau làm cho cái nồi lẩu API của team nát quá nên tao viết ra cái này để bọn mài follow theo. Đứa nào méo theo thì tao méc boss cuối năm méo tăng lương, méo thưởng cho chết mie chúng mài.
 
-## Vấn đề
+# Vấn đề
 
 _Hiện tại thì để mà nói thì mọi người vẫn viết API như bình thường, vẫn quẩy được, đẹp và ô cê dùng được... Méo sai. Nhưng mà dưới con mắt tràn đầy gỉ mắt của tao thì tao méo thích những cái chỗ sau:_
 
@@ -18,13 +20,13 @@ _Hiện tại thì để mà nói thì mọi người vẫn viết API như bìn
 
 * Rồi GET thì lại chèn thêm list, hoặc get trong url kiểu ```GET - api/product/list``` hoặc ```GET - api/product/getPagingProduct``` đấy nhìn có tức mắt không.
 
-## Quy ước
+# Quy ước
 
 _Phần này sẽ nói chung chung về các quy ước khi làm để mọi người cùng theo. Ờ thì mục đích là thế. Nếu có sai thì report cho tao sửa lại. Tài liệu nào chả cần update dăm ba lần mới hoàn thiện, sách giáo khoa thì cũng tái bản cả chục lần cơ mà._
 
 ### Các kiểu truyền params và cách dùng.
 
-1. App endpoint:
+### I. App endpoint:
 
 > Đại khái là mỗi app có một Endpoint riêng chia ra để không chung đụng với nhau. Kể cả các API dùng chung, có chung chức năng giữa các app nhưng vẫn nên tách endpoint ra khác nhau.
 
@@ -37,7 +39,9 @@ _Phần này sẽ nói chung chung về các quy ước khi làm để mọi ng�
   * Cùng là 1 vài ham common nào đó mà app nào cũng giống nhau thì để thành 2 cái /api/customer/common, /api/merchant/common
   * etc...
   
-1. Url params: 
+_Nói chung mục tiêu hướng tới là mỗi app 1 bộ API riêng. Không chung đụng. Còn mục tiêu sâu xa hơn thì đi uống beer nói phét sau._
+
+### II. Url params: 
 
 > Url params là dạng params ngay trên url, là 1 phần của url đó luôn. Thường sẽ để gắn id và id đó cũng là id của 1 table trong db.
 
@@ -47,9 +51,9 @@ Rồi thì quy ước luôn
 
 * Chỉ được phép có 1 param trên url param.
 
-* Url dài hay ngắn mặc kệ
+* Url dài hay ngắn mặc kệ. Chả sao cả, nhưng teammate đọc mà khó hiểu thì ăn chửi. Thế thôi.
 
-### Các Method và ý nghĩa của nó.
+### III Các Method và ý nghĩa của nó.
 
 1. GET:
 
