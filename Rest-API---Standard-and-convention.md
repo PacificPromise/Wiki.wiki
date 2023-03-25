@@ -30,9 +30,9 @@ _Phần này sẽ nói chung chung về các quy ước khi làm để mọi ng�
 
 Ex:
 
-    * /api/customer => cho ứng dụng khách hàng.
+* /api/customer => dành cho app customer.
 
-    * /api/thương gia =>. cho người bán ứng dụng
+* /api/merchant => dành cho app merchant.
 
 
 * Mỗi App sẽ luôn luôn có 1 API riêng nên sẽ luôn luôn có 1 đầu riêng biệt để app dễ config 
