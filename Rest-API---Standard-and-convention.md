@@ -58,8 +58,6 @@ _Nói chung mục tiêu hướng tới là mỗi app 1 bộ API riêng. Không c
 
 > Url params là dạng params ngay trên url, là 1 phần của url đó luôn. Thường sẽ để gắn id và id đó cũng là id của 1 table trong db.
 
-Rồi thì quy ước luôn 
-
 * Param phải luôn luôn là id.
 
 * Tốt nhất là nên chỉ có 1 param trên url param (trong các trường hợp nhất định cần thiết thì có thể thêm param nếu cần).
