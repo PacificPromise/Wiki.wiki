@@ -131,6 +131,6 @@ _Nói chung mục tiêu hướng tới là mỗi app 1 bộ API riêng. Không c
 
 # Tổng kết
 
-> Trên đây là các rule cơ bản, có tham khảo từ các rule khác trên mạng, mỗi nơi cóp nhặt một tí, kèm thêm tự chế thêm vài cái để phù hợp. Nên có thể sẽ giống và khác so với các chuẩn mà mọi người từng làm. nhưng cơ bản là vẫn trên tinh thần dễ hiểu và có 1 rule chung để dễ làm viêc.
+Trên đây là các rule cơ bản, có tham khảo từ các rule khác trên mạng, mỗi nơi cóp nhặt một tí, kèm thêm tự chế thêm vài cái để phù hợp. Nên có thể sẽ giống và khác so với các chuẩn mà mọi người từng làm. nhưng cơ bản là vẫn trên tinh thần dễ hiểu và có 1 rule chung để dễ làm viêc.
 
 Cảm ơn vì đã dành thời gian đọc hết cái mớ này. 
