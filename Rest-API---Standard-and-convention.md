@@ -71,7 +71,7 @@ Rồi thì quy ước luôn
 * Date time luôn luôn là String ISO => (sẽ có trường hợp đặc biệt nhưng chủ yếu là ISO).
 * Dữ liệu trong body càng ngắn càng tốt. dưới 4 kilobytes là pơ phẹt (khoảng 4800~5000 kí tự).
 * Dữ liệu trong trường data luôn luôn là object => không phải là array.
-* Nếu cần trả array thì bọc lại trong field data (tức là bọc thêm data 1 lần nữa) => truyền thêm các field limit, take, page, total, etc... nếu cần.
+* Nếu cần trả array thì bọc lại trong field data (tức là bọc thêm data 1 lần nữa) => truyền thêm các field limit, take, page, total, etc... nếu cần. (các field này sẽ lấy theo chuẩn của [datatable severside](https://datatables.net/manual/server-side), nhưng sửa lại từ camelcase -> snakecase)
 
 ```json 
 {
