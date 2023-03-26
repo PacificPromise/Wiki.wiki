@@ -124,9 +124,10 @@ Rồi thì quy ước luôn
 
 5. DELETE: Được dùng để xoá dữ liệu (hoặc với ý nghĩa xoá dữ liệu như update isDelete = true cũng sử dụng DELETE).
 
-> Nếu trong 1 API có sử dụng chung nhau, vừa update vừa insert vừa xoá thì sử dụng METHOD có mức độ lớn hơn để áp vào. 
-EX: 
-* Vừa insert vừa update thì dùng PUT.
-* Vừa update vừa xoá thì là DELETE.
-* Vừa insert, update, xoá thì DELETE
+> Nếu trong 1 API có sử dụng chung nhau, vừa update vừa insert vừa xoá thì sử dụng METHOD có mức độ lớn hơn để áp vào.
+>
+> EX: 
+> * Vừa insert vừa update thì dùng PUT.
+> * Vừa update vừa xoá thì là DELETE.
+> * Vừa insert, update, xoá thì DELETE
 
