@@ -34,6 +34,8 @@ _Phần này sẽ nói chung chung về các quy ước khi làm để mọi ng�
   * Nếu là boolean thì luôn luôn có 'is' ở đầu (Ex: is_delete, is_update)
   * Nếu là field boolean có liên quan tới quyền được thao tác thì thêm permission (ex: is_delete_permision, is_update_permision)
 
+* Url luôn ở dạng hyphencase (ex: /api/merchant/car-favorites)
+
 ### I. App endpoint:
 
 > Đại khái là mỗi app có một Endpoint riêng chia ra để không chung đụng với nhau. Kể cả các API dùng chung, có chung chức năng giữa các app nhưng vẫn nên tách endpoint ra khác nhau.
