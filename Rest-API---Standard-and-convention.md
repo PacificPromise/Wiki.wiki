@@ -69,7 +69,7 @@ Rồi thì quy ước luôn
 * Dữ liệu gửi lên luôn luôn ở dạng JSON
 * Số điện thoại luôn luôn là dạng String.
 * Date time luôn luôn là String ISO => (sẽ có trường hợp đặc biệt nhưng chủ yếu là ISO).
-* Dữ liệu trong body không vượt quá 4 kilobytes 
+* Dữ liệu trong body càng ngắn càng tốt. dưới 4 kilobytes.
 
 ### III Các Method và ý nghĩa của nó.
 
