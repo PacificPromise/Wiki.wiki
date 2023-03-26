@@ -26,6 +26,14 @@ _Phần này sẽ nói chung chung về các quy ước khi làm để mọi ng�
 
 ### Các kiểu truyền params và cách dùng.
 
+### I. Field, parameter, url, uri:
+
+* Các field và params:
+  * Nếu là danh từ thì luôn luôn ở dạng số ít (không cần phải thêm s hay es gì cả).
+  * Nếu là động từ thì luôn luôn để ở hiện tại (không có quá khứ hay tương lai, phân từ 2 hay gì hết).
+  * Nếu là boolean thì luôn luôn có 'is' ở đầu (Ex: is_delete, is_update)
+  * Nếu là field boolean có liên quan tới quyền được thao tác thì thêm permission (ex: is_delete_permision, is_update_permision)
+
 ### I. App endpoint:
 
 > Đại khái là mỗi app có một Endpoint riêng chia ra để không chung đụng với nhau. Kể cả các API dùng chung, có chung chức năng giữa các app nhưng vẫn nên tách endpoint ra khác nhau.
