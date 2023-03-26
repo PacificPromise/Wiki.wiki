@@ -114,6 +114,19 @@ Rồi thì quy ước luôn
 
 ### III Các Method và ý nghĩa của nó.
 
-1. GET:
+1. GET: Được dùng để lấy dữ liệu.
 
-- Chỉ được dùng để lấy dữ liệu 
+2. POST: Được sử dụng khi insert dữ liệu.
+
+3. PUT: Được sử dụng để update toàn bộ record (thiếu field nào thì field đó sẽ có giá trị null/undefined).
+
+4. PATCH: Được sử dụng để update 1 vài field nhất định mà client gửi lên (field nào không gửi thì field đó không thay đổi).
+
+5. DELETE: Được dùng để xoá dữ liệu (hoặc với ý nghĩa xoá dữ liệu như update isDelete = true cũng sử dụng DELETE).
+
+> Nếu trong 1 API có sử dụng chung nhau, vừa update vừa insert vừa xoá thì sử dụng METHOD có mức độ lớn hơn để áp vào. 
+EX: 
+* Vừa insert vừa update thì dùng PUT.
+* Vừa update vừa xoá thì là DELETE.
+* Vừa insert, update, xoá thì DELETE
+
