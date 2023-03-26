@@ -57,9 +57,9 @@ _Nói chung mục tiêu hướng tới là mỗi app 1 bộ API riêng. Không c
 
 Rồi thì quy ước luôn 
 
-* Param phải luôn luôn là 1 id.
+* Param phải luôn luôn là id.
 
-* Chỉ được phép có 1 param trên url param.
+* Tốt nhất là nên chỉ có 1 param trên url param (trong các trường hợp nhất định cần thiết thì có thể thêm param nếu cần).
 
 * Url dài hay ngắn mặc kệ. Chả sao cả, nhưng teammate đọc mà khó hiểu thì ăn chửi. Thế thôi.
 
