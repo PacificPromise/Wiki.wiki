@@ -35,6 +35,7 @@ _Phần này sẽ nói chung chung về các quy ước khi làm để mọi ng�
   * Nếu là field boolean có liên quan tới quyền được thao tác thì thêm permission (ex: is_delete_permision, is_update_permision)
 
 * Url luôn ở dạng hyphencase (ex: /api/merchant/car-favorites)
+  * không đặt Url dạng camelcase, snakecase, pascalcase 
 
 ### I. App endpoint:
 
