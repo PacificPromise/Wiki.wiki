@@ -24,8 +24,6 @@ _Hiện tại thì để mà nói thì mọi người vẫn viết API như bìn
 
 _Phần này sẽ nói chung chung về các quy ước khi làm để mọi người cùng theo. Ờ thì mục đích là thế. Nếu có sai thì report cho tao sửa lại. Tài liệu nào chả cần update dăm ba lần mới hoàn thiện, sách giáo khoa thì cũng tái bản cả chục lần cơ mà._
 
-### Các kiểu truyền params và cách dùng.
-
 ### I. Field, parameter, url, uri:
 
 * Các field và params:
