@@ -32,7 +32,7 @@ _Phần này sẽ nói chung chung về các quy ước khi làm để mọi ng�
   * Nếu là danh từ thì luôn luôn ở dạng số ít (không cần phải thêm s hay es gì cả).
   * Nếu là động từ thì luôn luôn để ở hiện tại (không có quá khứ hay tương lai, phân từ 2 hay gì hết).
   * Nếu là boolean thì luôn luôn có 'is' ở đầu (Ex: is_delete, is_update)
-  * Nếu là field boolean có liên quan tới quyền được thao tác thì thêm permission (ex: is_delete_permision, is_update_permision)
+  * Nếu là field boolean có liên quan tới quyền được thao tác thì thêm permission (ex: is_delete_permission, is_update_permission)
 
 * Url luôn ở dạng hyphencase (ex: /api/merchant/car-favorites)
   * không đặt Url dạng camelcase, snakecase, pascalcase 
