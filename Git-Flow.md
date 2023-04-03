@@ -3,9 +3,9 @@
  - Release : chứa code release ở version tiếp theo
  - Feature : Chứa code chức năng
 
-## Quy trình merge code
+# Quy trình merge code
  - Check out từ branch master -> release (vd : releases/release-1.1.0)
- - Check out từb branch release -> branch feature 
+ - Check out từ branch release -> branch feature 
  - Khi hoàn thành ở branch feature merge code vào branch releases
  - Khi hoàn release bản mới thì merge code từ branch release -> master 
 
